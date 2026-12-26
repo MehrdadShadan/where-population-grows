@@ -12,7 +12,7 @@ Where did the population grow fastest between 2015 and 2025?
 Population by country and year, 1960-2025, from the World Bank ([datasets/population](https://github.com/datasets/population), CC BY 4.0). Region and area from [mledoze/countries](https://github.com/mledoze/countries) (ODbL), map from [Natural Earth](https://www.naturalearthdata.com/) (public domain).
 
 ## 3. Tools
-Python, pandas, GeoPandas, Matplotlib
+Python, pandas, GeoPandas, Matplotlib, Tableau
 
 ## 4. What I did
 - Removed groups like "World" and "Arab World" and kept only real countries.
@@ -34,6 +34,8 @@ Python, pandas, GeoPandas, Matplotlib
 **Poland and Iran:** in 1960 Poland had more people than Iran. In 2025 Iran has more than twice as many.
 
 ![Poland and Iran](images/poland_iran.png)
+
+**Interactive version:** [Tableau dashboard](https://public.tableau.com/app/profile/mehrdad.shadan/viz/WorldPopulation1960-2025/Wherethepopulationgrowsandshrinks)
 
 ## 6. What was tricky in this project
 - The file mixes countries with groups like "World" and "Arab World". Without cleaning, many people are counted several times.
